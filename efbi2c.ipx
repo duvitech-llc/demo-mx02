@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DiamondModule name="efbi2c" module="EFB" VendorName="Lattice Semiconductor Corporation" generator="IPexpress" date="2026 01 16 23:02:03.772" version="1.2" type="Module" synthesis="lse" source_format="Verilog">
+  <Package>
+		<File name="efbi2c.lpc" type="lpc" modified="2026 01 16 23:02:00.000"/>
+		<File name="efbi2c.v" type="top_level_verilog" modified="2026 01 16 23:02:00.000"/>
+		<File name="efbi2c_tmpl.v" type="template_verilog" modified="2026 01 16 23:02:00.000"/>
+  </Package>
+</DiamondModule>
