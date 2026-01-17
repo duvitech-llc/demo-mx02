@@ -1,0 +1,72 @@
+# Lattice Diamond / Radiant / ispLEVER output
+*.bit
+*.jed
+*.ncd
+*.ngd
+*.par
+*.pad
+*.prf
+*.pt
+*.twr
+*.mrp
+*.drc
+*.bgn
+*.cam
+*.asd
+*.arearep
+*.alt
+*.lsedata
+*.summary.html
+*.html
+*.xml
+*.log
+*.lpf
+*.lpc
+*.naf
+*.sort
+*.srp
+*.ipx
+*.edn
+*.tcl
+*.xcf
+*.p2t
+*.p3t
+*.t2b
+*.dir/
+*.synproj
+*.vhd.bak
+*.v.bak
+*.bak
+*.tmp
+*.swp
+*.swo
+*.db
+
+# Tool-specific folders
+impl*/ 
+*.dir/
+*.tcr
+*.tcr/
+*.tcl
+*.ldf
+
+# User-specific files
+*.user
+*.lock
+*.DS_Store
+Thumbs.db
+
+# Generated Verilog/VHDL
+*_prim.v
+*_lse.twr
+*_lse_lsetwr.html
+
+# Ignore coregen and generated IP
+*.xco
+*.xci
+*.cgp
+*.cgc
+*.ngc
+
+# Ignore backup and temp files
+*~
